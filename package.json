@@ -1,0 +1,11 @@
+{
+  "name": "bumpy-catalog-generate-repro",
+  "private": true,
+  "packageManager": "yarn@4.16.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@varlock/bumpy": "1.18.1"
+  }
+}
